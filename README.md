@@ -19,6 +19,8 @@
 
 ![Glimmer for Mac: the coach suggesting one small next step](docs/readme/mac-coach-light.webp)
 
+Want to help build, test, or document the app? Read the [contribution guide](CONTRIBUTING.md).
+
 ## Check your energy. Pick one small thing. Notice what helps.
 
 Glimmer starts with a ten-second energy check, so a low day gets a smaller plan, and that's the point. Give today one small task, log a moment while you still feel it, and turn the dial to how it left you. Over a week, Glimmer shows you what actually nourishes you and what drains you, then suggests one small experiment to try next.
