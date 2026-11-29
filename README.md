@@ -7,8 +7,8 @@
 <p align="center"><strong>A gentle spiritual life coach for minds too busy thinking.</strong><br>Free and private, for deep thinkers, neurodivergent minds, and anyone too busy thinking to keep a tidy to-do list.</p>
 
 <p align="center">
-  <a href="https://glimmertoday.com/download"><strong>Download for Mac</strong></a> ·
-  <a href="https://glimmertoday.com">glimmertoday.com</a> ·
+  <a href="https://glimmertoday.ai/download"><strong>Download for Mac</strong></a> ·
+  <a href="https://glimmertoday.ai">glimmertoday.ai</a> ·
   <a href="#build-it-yourself">Build it yourself</a> ·
   <a href="LICENSE">public domain (Unlicense)</a>
 </p>
@@ -70,7 +70,7 @@ Each tool runs on your device with Apple Intelligence, or through the agent you 
 Use a Mac with Xcode 26 or later.
 
 ```sh
-git clone https://github.com/protomota/glimmer.git
+git clone https://github.com/projectatomai/glimmer.git
 cd glimmer/native
 open Glimmer.xcodeproj
 ```
@@ -87,21 +87,17 @@ Choose the **Glimmer** scheme and run it on My Mac, an iPhone or an iPad simulat
 
 Glimmer is free, and its source is open under the [public domain (Unlicense)](LICENSE). Use it, change it, ship it, sell it. Third-party packages keep their own licenses.
 
-[Website](https://glimmertoday.com) · [Help](https://glimmertoday.com/support) · [Send feedback](https://protomota.com/apps?app=glimmer#feedback)
+[Website](https://glimmertoday.ai) · [Help](https://glimmertoday.ai/support) · [Send feedback](https://projectatom.ai/apps?app=glimmer#feedback)
 
 ---
 
-<p align="center">
-  <a href="https://protomota.com"><img src="docs/readme/protomota-logo.png" width="40" height="40" alt="Protomota"></a>
-</p>
-
-<p align="center"><strong>Made by <a href="https://protomota.com">Protomota</a>.</strong> Free apps, open source and public domain (Unlicense).</p>
+<p align="center"><strong>A <a href="https://projectatom.ai/">Project ATOM</a> app.</strong> Free, open source, and in the public domain (Unlicense).</p>
 
 <p align="center">
   <a href="https://opentalon.ai">OpenTalon</a> ·
   <a href="https://inkspring.ai">Inkspring</a> ·
   <a href="https://jotley.ai">Jotley</a> ·
-  <a href="https://glimmertoday.com">Glimmer</a> ·
+  <a href="https://glimmertoday.ai">Glimmer</a> ·
   <a href="https://pulsecanvas.ai">PulseCanvas</a> ·
   <a href="https://voxley.si">Voxley</a> ·
   <a href="https://textley.ai">Textley</a> ·
@@ -109,4 +105,4 @@ Glimmer is free, and its source is open under the [public domain (Unlicense)](LI
   <a href="https://bucksley.ai">Bucksley</a>
 </p>
 
-<p align="center"><a href="https://lab.protomota.com">Join the Lab</a> · <a href="https://newsletter.protomota.com">Newsletter</a> · <a href="https://protomota.com/open-source">Open source at Protomota</a></p>
+<p align="center"><a href="https://projectatom.ai/apps">Project ATOM apps</a> · <a href="https://projectatom.ai/apps#open-source">Open-source projects</a></p>

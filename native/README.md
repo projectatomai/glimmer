@@ -69,7 +69,7 @@ Glimmer's MCP server is the app executable started with `--mcp` (`AgentAccess.sw
 
 Setup lives in the same panel (`AgentSetup.swift`), Claude Code first:
 
-- **Claude Code**: **Save Project Connection…** adds a `glimmer` STDIO entry to `.mcp.json` in a folder the user picks and keeps other servers. The plugin `protomota-glimmer-mcp` in [protomota/mcp](https://github.com/protomota/mcp) does the same with a bundled skill.
+- **Claude Code**: **Save Project Connection…** adds a `glimmer` STDIO entry to `.mcp.json` in a folder the user picks and keeps other servers. The plugin `protomota-glimmer-mcp` in [Project ATOM’s MCP plugins](https://github.com/projectatomai/mcp) does the same with a bundled skill.
 - **Codex**: Settings → MCP servers → Add server → STDIO, with the command (`/Applications/Glimmer.app/Contents/MacOS/Glimmer`) and the argument `--mcp`.
 - **Claude chat**: **Save Claude Extension…** writes `Glimmer.mcpb`, a small Node wrapper that starts the same server.
 
@@ -77,7 +77,7 @@ Setup lives in the same panel (`AgentSetup.swift`), Claude Code first:
 
 ## Ratings and support
 
-Settings and the Mac About window share the rating, free technical support, sharing, feedback and More Free Apps links. Glimmer has no purchases: every feature is free and support tickets on protomota.com cost nothing. Feedback opens the same Protomota form used by Jotley and OpenTalon. After five successful local moment logs in an App Store-configured build, Glimmer makes one native review request when Today is idle, unless the user already opened the manual review link. Apple controls whether its prompt appears.
+Settings and the Mac About window share the rating, free technical support, sharing, feedback and More Free Apps links. Glimmer has no purchases: every feature is free, including [app support](https://glimmertoday.ai/support). Use the [Project ATOM feedback form](https://projectatom.ai/apps?app=glimmer#feedback) to send feedback. After five successful local moment logs in an App Store-configured build, Glimmer makes one native review request when Today is idle, unless the user already opened the manual review link. Apple controls whether its prompt appears.
 
 On Mac, after five logged moments, Glimmer shows a support card (feedback, share, free support, more apps) at most once a week. **Later** hides it for a week; **Don’t show again** turns it off for good (`glimmer.community.supportDismissed`). Settings → Ratings & support still opens the card on request. The iPhone and iPad apps show no prompt of their own.
 
