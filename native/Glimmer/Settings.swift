@@ -290,7 +290,7 @@ struct AboutPanel: View {
                     GlimmerLogo(size: 58)
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Glimmer").font(GlimmerFont.display(.title, weight: .bold))
-                        Text("Version \(version) (\(build)) · Protomota Software")
+                        Text("Version \(version) (\(build)) · Project ATOM")
                             .font(.subheadline).foregroundStyle(.secondary)
                     }
                 }
@@ -329,7 +329,7 @@ struct AboutPanel: View {
                                  trailing: "arrow.up.right")
                     }.glassRow()
                     Link(destination: StoreLinks.protomotaApps) {
-                        RowLabel(title: "More Free Apps by Protomota", icon: "square.grid.2x2.fill", tint: GlimmerColor.honey,
+                        RowLabel(title: "More Free Apps from Project ATOM", icon: "square.grid.2x2.fill", tint: GlimmerColor.honey,
                                  trailing: "arrow.up.right")
                     }.glassRow()
                     #if os(macOS)
@@ -359,7 +359,7 @@ struct JournalBackup: FileDocument {
     func fileWrapper(configuration: WriteConfiguration) throws -> FileWrapper { FileWrapper(regularFileWithContents: data) }
 }
 
-/// Free personal technical support on protomota.com, the same on every device.
+/// Free personal technical support, the same on every device.
 struct SupportTicketRow: View {
     @Environment(\.openURL) private var openURL
 

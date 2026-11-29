@@ -5,10 +5,10 @@ import AppKit
 
 enum StoreLinks {
     static let website = URL(string: "https://glimmertoday.ai/")!
-    static let protomotaApps = URL(string: "https://protomota.com/apps")!
-    static let feedback = URL(string: "https://protomota.com/apps?app=glimmer#feedback")!
-    /// Help articles and personal support tickets on protomota.com.
-    static let support = URL(string: "https://protomota.com/support?app=glimmer")!
+    static let protomotaApps = URL(string: "https://projectatom.ai/apps")!
+    static let feedback = URL(string: "https://projectatom.ai/apps?app=glimmer#feedback")!
+    /// Help articles and personal support.
+    static let support = URL(string: "https://glimmertoday.ai/support")!
 
     static var review: URL? {
         guard let id = Bundle.main.object(forInfoDictionaryKey: "GlimmerAppStoreID") as? String,
@@ -100,7 +100,7 @@ struct GlimmerSupportSheet: View {
                     symbol: "headphones", tint: GlimmerColor.dusk, action: .support) {
                     visit(.support, url: StoreLinks.support)
                 }
-                row("More Free Apps by Protomota", detail: "Explore more free apps from our studio",
+                row("More Free Apps from Project ATOM", detail: "Explore more free apps from Project ATOM",
                     symbol: "square.grid.2x2.fill", tint: GlimmerColor.honey, action: .apps) {
                     visit(.apps, url: StoreLinks.protomotaApps)
                 }
