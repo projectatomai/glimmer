@@ -21,6 +21,12 @@
 
 Want to help build, test, or document the app? Read the [contribution guide](CONTRIBUTING.md).
 
+## Language: Rust first
+
+Rust is our programming language of choice across all of our products, this one included. New apps, features, tools, services and firmware are written in Rust. Web pages may use HTML, CSS and JavaScript where a browser needs them, with Rust compiled to WebAssembly where it fits. Do not start new work in Swift or any other platform-only language.
+
+Status: This app is written in Swift today. It is a candidate to port to Rust (Glimmer OS itself is Rust, in atom-platform). Keep the working Swift code running until the port is planned; don't rewrite it piecemeal.
+
 ## Check your energy. Pick one small thing. Notice what helps.
 
 Glimmer starts with a ten-second energy check, so a low day gets a smaller plan, and that's the point. Give today one small task, log a moment while you still feel it, and turn the dial to how it left you. Over a week, Glimmer shows you what actually nourishes you and what drains you, then suggests one small experiment to try next.
