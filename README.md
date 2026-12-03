@@ -72,7 +72,7 @@ Each tool runs on your device with Apple Intelligence, or through the agent you 
 Use a Mac with Xcode 26 or later.
 
 ```sh
-git clone https://github.com/projectatomai/glimmer.git
+git clone https://branchwell.ai/glimmer/app.git glimmer
 cd glimmer/native
 open Glimmer.xcodeproj
 ```
